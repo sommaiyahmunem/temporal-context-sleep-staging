@@ -1,0 +1,9 @@
+numpy
+pandas==2.2.3
+scipy
+scikit-learn
+mne
+matplotlib
+seaborn
+yasa
+statsmodels
